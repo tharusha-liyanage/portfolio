@@ -1,5 +1,5 @@
 import img1 from "../assets/img2.png";
-import cvPdf from "../assets/Tharusha_Liyanage_Software_Engineering_Intern_CV.pdf";
+import cvPdf from "../assets/Tharusha_Liyanage_Software_Engineering_Intern_CV-D4-BcO4d.pdf";
 export const HERO_DATA = {
     name: "Tharusha Liyanage",
     tagline: "Full-Stack Developer",

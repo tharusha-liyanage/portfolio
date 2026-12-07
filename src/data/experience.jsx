@@ -18,7 +18,7 @@ export const EXPERIENCE_DATA = [
     type: "Education",
     title: "BSc Hons in Computer Science & Technology",
     institution: "Uva Wellassa University of Sri Lanka",
-    cgpa: "CGPA: 3.72/4.00",
+    cgpa: "CGPA: 3.86/4.00",
     date: "2023 - 2026",
     location: "Sri Lanka",
     description: "Focused on software engineering principles, programming, web technologies, and system design while building practical academic projects.",
